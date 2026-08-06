@@ -1,0 +1,47 @@
+Das spiel soll runden bzw wellen basiert sein. Nach jeder welle kommt man einmal in den "shop / item" bereich. Es soll eine währung geben (da nehmen wir einfach erstmal $) wir machen es so das die gegner geld droppen, aber auch xp geben (xp droppt nicht, sondern wird dem spieler direkt gutgeschreiben nach töten eines gegners. Kleine anzeige mit "+ 1 xp" möglich) 
+
+Jedes levelup ermöglich (nach ende der welle) das auswählen zwischen 4 upgrades pro in der welle gemachtem level (es gibt insgesamt 12 verschiedene upgrades, wovon aber eben nur 4 gezeigt werden randomized)
+
+Hier einmal ein paar values zum orientieren (feuerrate ist pro sekunde):
+Base HP spieler: 100
+Base schaden, feuerrate pistole: 25, 3
+base schaden, feuerate SMG: 15, 9
+Base schaden, feuerrate Shotgun: 35, 2 (besonderheit: schießt 6 "schrottkugeln")
+base schaden, feuerrate Sturmgewehr:  30, 6
+base schaden, angriffgeschw. messer: 30, 3
+base scha., angrifgesch. machete: 50, 2
+
+Es soll auch verschiedene gegner geben (optisch unterschieden durch farbe d.h. grün, blau, lila, gelb, rot)
+
+Grün: Standard gegner, ausgewogener schaden und 100 HP
+blau: ranged gegner, ausgewogener schaden und 50 HP, hält abstand vom spieler (rennt weg wenn spieler zu nah, greift während des weg rennens nicht an)
+lila: schneller gegner (bewegt sich in dash-bewegungen fort), ausgewoger schaden, 70 HP
+Gelb: wie der standard gegner, fungiert allerdings wie ein creeper aus minecraft und hat nur 50 HP
+
+---
+
+Base bewegungsgeschw. spieler: 20
+Base bewegungs geschw. 
+grün gegner: 35
+blau gegner: 50
+lila gegner: 70 (aber eben in dash-bewegungen)
+gelb: 35
+
+Spawn rate gegner:
+grün: häufig
+blau: mittel häufig
+lila: weniger häufig
+gelb: wenig
+
+Mit jeder welle werden gegner schaden und HP mit einem bestimmten wert (suche dir am besten einen ausbalancierten wert raus der auch in sowas wie brotato oder vampiere survivor genutzt wird) skaliert
+
+---
+Die lila gegner dürfen sich wirklich nur im dash bewegen. wenn sie grade nicht im dash sind, stehen sie still. Außerdem sollen die lila gegner etwas weniger weit dashen (also der dash soll kürzer)
+
+Füge außerdem rudimentäre sound effekte für schießen, impact, zeug aufsammeln und mit maus über UI hovern und clicken hinzu.
+
+eine main menü music wäre auch gut.
+
+im main menü unten rechts kann "xmc studios" und unten links die versions nummmer "version 0.5 beta" hin. 
+
+Beim leaderboard soll auch die höchste welle und zeit dargestellt werden, die ein spieler hatte. 

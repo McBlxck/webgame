@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  kreis-shooter:
+    build: .
+    container_name: kreis_shooter_2
+    ports:
+      - "80:3000" # Erreichbar über http://localhost oder deine Server-IP
+    volumes:
+      - ./data:/app/data # Speichert das Highscore-Leaderboard dauerhaft auf dem Host
+    restart: always

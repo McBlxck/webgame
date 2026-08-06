@@ -1,0 +1,28 @@
+
+Shop-Bug fixen (Sell löst Shop-Reroll aus)
+
+Lila Gegner buffen
+
+Save-Game-Bug fixen
+
+DMG-Scaling der Gegner runtersetzen
+
+Mehr HP-Items & mehr Max-Items
+
+Special Items MKS (mehr Slow / mehr Burn / mehr Chain / Chain-DMG)
+
+Spielernamen einzigartig behalten (mit Passwort)
+
+Achievements-Speicherfehler beheben
+
+[5.8.2026, 17:37:11] [Spieler: EinsPepelino] Player-Stats (Playtime ; Kills ; Waves überlebt ; Höchste Welle)
+
+Es gibt einen bug, der es nicht ermöglicht spielstände zu speichern. Wenn man in einer runde das spiel speichert und dann auf "Hauptmenü" drückt, steht dort "Ungespeicherte spielstände werden gelöscht" mit den buttons "Nein, spielstand laden" und "ja, spielstand löschen" (auf ja drücken sorgt dafür, dass der spielstand, selbst wenn er vorher gespeichert wurde, gelöscht wird). Das sollte nicht so sein. Stattdessen sollte dort die option "Nein, zurück zum spiel" und "ja, zurück ins hauptmenü" stehen, und wenn spielstände vorher gespeichert wurden soll dieser gespeicherte spielstand einfach bestehen bleiben und im hauptmenü wie gewöhnlich durch "spiel laden" geöffnet werden.
+
+Bei den items im item-invetar kann man nciht auf "verkaufen" clicken, da das hover menü zu schnell weg geht. Man sollte auf das item drücken können wodurch das hover-menü bestehen bleibt bis man irgendwo anders hinklickt.
+
+Der racketwerfer muss eine höhere AOE haben (sagen wir mal +15%). Entferne den sound effect des racketwerfers.
+
+Gebe den main bossen (also die, die alle 10 waves kommen) 50% mehr HP.  
+
+[5.8.2026, 20:59:05] [Spieler: EinsPepelino] Gib mir meine Achievements!

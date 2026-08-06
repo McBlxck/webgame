@@ -1,0 +1,47 @@
+[
+  {
+    "name": "EinsPepelino",
+    "score": 2004280,
+    "wave": 61,
+    "time": "??:??",
+    "classId": "square",
+    "withPrestige": false,
+    "version": "version 8.9.6 beta"
+  },
+  {
+    "name": "EinsPepelino",
+    "score": 1805190,
+    "wave": 56,
+    "time": "42:35",
+    "classId": "triangle",
+    "withPrestige": false,
+    "version": "version 8.9.6 beta"
+  },
+  {
+    "name": "Spieler",
+    "score": 1469270,
+    "wave": 53,
+    "time": "38:32",
+    "classId": "triangle",
+    "withPrestige": false,
+    "version": "version 8.9.6 beta"
+  },
+  {
+    "name": "ling ling",
+    "score": 873800,
+    "wave": 59,
+    "time": "67:45",
+    "classId": "circle",
+    "withPrestige": false,
+    "version": "version 8.9.6 beta"
+  },
+  {
+    "name": "Meliodasbtw",
+    "score": 468170,
+    "wave": 46,
+    "time": "31:04",
+    "classId": "triangle",
+    "withPrestige": false,
+    "version": "version 8.9.6 beta"
+  }
+]
